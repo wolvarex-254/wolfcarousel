@@ -1,0 +1,31 @@
+{
+  "author": "Briton Kiplangat (Silent Wolf) <WOLF TECH>",
+  "description": "Transparent, unobfuscated carousel-message helper for wolfsocket / Baileys. No eval, no string-table obfuscation.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "homepage": "https://github.com/wolvarex-254/wolfcarousel",
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "wolfsocket",
+    "carousel",
+    "interactive-message",
+    "wolf-tech"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "wolfcarousel",
+  "peerDependencies": {
+    "wolfsocket": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wolvarex-254/wolfcarousel.git"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
